@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Book Reflection Blog",
+    "section": "",
+    "text": "This book focused on the problems that arise from how we train AI and machine learning models, along with the great opportunities that come from AI and machine learning.\nTo introduce this idea he tells the story of Google’s Word-To-Vec program. This program allowed users to perform math on vectorized words to create analogies. A common example is\n\\[\n\\text{King} - \\text{Man} + \\text{Woman} = \\text{Queen}\n\\]\nThis program read text and without supervision (not user input) was able to glean that the words King and Queen were related, and Man and Woman were the difference.\nThe problem with Word-To-Vec is this equation:\n\\[\n\\text{Doctor} - \\text{Man} + \\text{Woman} = \\text{Nurse}\n\\]\nThis, as Brian Christrian put it, is the alignemtn problem. Word-To-Vec learned how to compare words, and it learned that without the attribute ‘Man’ a Doctor became a Nurse.\nBrian Christrian explores this problem, and different solutions that are possible, especially when the training data is skewed. No one told Word-To-Vec about that relationship, but because it is some (unfortunately) engrained in our literature, it was a relationship that Word-To-Vec found.\n\n\n\nThis shows us how important it is to be aware of what we are putting in when we are creating or using AI. If I am training or designing a model how to drive a car, and I always end up making right turns, it will prefer right turns to left turns.\nChristian explores an example of this in early self driving car experiments. One of the problems they had was that the training data was too good. Drivers rarely (if ever) veered off the road or made major mistakes. This meant that while the computer was driving it did really well, until it went off track. Because it had never been taught how to correct bad driving, it would quickly fail. The machine was only taught how to drive the right way, never how to recover from the wrong way. This is a small difference, but may be detrimental when a car veers off the road and has no way to correct itself."
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  },
+  {
+    "objectID": "index.html#overview",
+    "href": "index.html#overview",
+    "title": "Book Reflection Blog",
+    "section": "",
+    "text": "This book focused on the problems that arise from how we train AI and machine learning models, along with the great opportunities that come from AI and machine learning.\nTo introduce this idea he tells the story of Google’s Word-To-Vec program. This program allowed users to perform math on vectorized words to create analogies. A common example is\n\\[\n\\text{King} - \\text{Man} + \\text{Woman} = \\text{Queen}\n\\]\nThis program read text and without supervision (not user input) was able to glean that the words King and Queen were related, and Man and Woman were the difference.\nThe problem with Word-To-Vec is this equation:\n\\[\n\\text{Doctor} - \\text{Man} + \\text{Woman} = \\text{Nurse}\n\\]\nThis, as Brian Christrian put it, is the alignemtn problem. Word-To-Vec learned how to compare words, and it learned that without the attribute ‘Man’ a Doctor became a Nurse.\nBrian Christrian explores this problem, and different solutions that are possible, especially when the training data is skewed. No one told Word-To-Vec about that relationship, but because it is some (unfortunately) engrained in our literature, it was a relationship that Word-To-Vec found."
+  },
+  {
+    "objectID": "index.html#what-do-we-learn",
+    "href": "index.html#what-do-we-learn",
+    "title": "Book Reflection Blog",
+    "section": "",
+    "text": "This shows us how important it is to be aware of what we are putting in when we are creating or using AI. If I am training or designing a model how to drive a car, and I always end up making right turns, it will prefer right turns to left turns.\nChristian explores an example of this in early self driving car experiments. One of the problems they had was that the training data was too good. Drivers rarely (if ever) veered off the road or made major mistakes. This meant that while the computer was driving it did really well, until it went off track. Because it had never been taught how to correct bad driving, it would quickly fail. The machine was only taught how to drive the right way, never how to recover from the wrong way. This is a small difference, but may be detrimental when a car veers off the road and has no way to correct itself."
+  }
+]
