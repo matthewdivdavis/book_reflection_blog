@@ -30,15 +30,59 @@ Brian Christrian explores this problem, and different solutions that are possibl
 data is skewed. No one *told* Word-To-Vec about that relationship, but because it is some (unfortunately) engrained
 in our literature, it was a relationship that Word-To-Vec found. 
 
-## What Do We Learn? 
+## COMPAS, Is It Worth It?
 
-This shows us how important it is to be aware of what we are putting in when we are creating or using AI. 
-If I am training or designing a model how to drive a car, and I always end up making right turns, 
-it will prefer right turns to left turns. 
+A more jarring example was the COMPAS (Correctional Offender Management Pofiling for Alternative Sanctions) software
+used to predict criminal recidivism and risk. This program gave individuals a risk score from 1 to 10. This was then 
+to be used in decisions for setting bond for individuals under arrest. It claimed high accuracy, but journalists found
+that often the errors (although few) were extremely big, and biased. 
 
-Christian explores an example of this in early self driving car experiments. One of the problems they had was that
-the training data was *too* good. Drivers rarely (if ever) veered off the road or made major mistakes. This meant
-that while the computer was driving it did really well, until it went off track. Because it had never been taught how 
-to correct bad driving, it would quickly fail. The machine was only taught how to drive the right way, never how to 
-recover from the wrong way. This is a small difference, but may be detrimental when a car veers off the road and 
-has no way to correct itself. 
+They found that the program was more likely to give a high risk score (bad) to people of color or African descent, 
+where it gave similar caucasian individuals a significantly lower score. 
+
+The first problem is obvious, the program is racist. But here's the second problem, is the racism worth it? 
+If the COMPAS program is 60% accurate (as found in the book), then for 60% of cases it is more secure and can remove 
+individual or courtroom bias. Also, a quick decision saves the court and taxpayers money for each case. But the cost
+is extremely high to the individuals denied bail who normally would have received it without the COMPAS program due
+to the biased reading of race. 
+
+This is really what interested me about this book, recognizing and understanding the tradeoffs. No program is going 
+to be perfect, but if it has major differences in performance for minority groups, then that might not be worth the 
+other 60% accuracy. 
+
+## Parsimony and Clarity
+
+At risk of being a little crass, I'll share an example from the book about simple models. 
+
+Christian talks about the importance of simple and clear models. Some neural-nets or deep-learning models have the 
+downside of being a 'black-box'. These models take an input, and give an accurate output, but we have no clue how it gets that. 
+The benefit to clear and simple models, is that we can know exactly which inputs pull on, or change the output. 
+
+Christian tells the story of a model developed in the midwest to predict marital happiness taking two variables, 
+number of fights a couple has in a week, and the number of times the couple has sex in a week. The model took the 
+two numbers, subtracted one from the other, and then based the prediction off that, and it was nearly as accurate as 
+the deep-learning models. 
+
+$$
+n_\text{sex} - n_\text{fights} = \text{Marriage Success Predictor}
+$$
+
+The problem with simple and clear models is that they found people trusted clear models more without verifying results. 
+Because they could tell exactly what it was doing, they didn't check the outputs, which may not be the output the user desired. 
+This, to me, is the quintessential problem with AI. If we think it is so good, that we trust it's every move,
+but we don't verify, we'll end up with terrible results. And the more clear a model is, the more people tend to trust
+it over the 'black-box' models. 
+
+## Conclusion
+
+In Christian's conclusion he tells a personal experience of a waking up at night sweating in a far too hot bedroom. 
+The room was so hot, that he was worried the house he was in was on fire. He touched the bedroom door, and it was cold. 
+Stepping into the hallway, he was hit with a rush of cold air. He finally realized the thermostat controlling the 
+temperature was in an neighboring room. In the other room, the door was open, so the heat from the room was going 
+to the cold hallway, and rest of the house, so the thermostat always thought the room was cold. But for the 
+room Christian was in, the closed door room, he was baking. 
+
+This story of a thermostat doing exactly its job is a good example of the full theme of the book. Often, machines 
+will do *exactly* what we ask them to, so if we ask them to heat a room until a certain temperature, it will do that
+at any cost. In each attempt to train models with data we may be inadvertently be handing the model a bias that is deeply 
+and negatively impacting a large portion of the population. This, Christian says, is the alignment problem. 
